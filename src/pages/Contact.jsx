@@ -45,7 +45,7 @@ const handleHelpChange = (e) => {
             <section className="contact-wrapper">
                 <div className="contact-info">
                     <div className="info-block">
-                        <div className="info-icon"><img src="/icons/chat-icon.png" /></div>
+                        <div className="info-icon"><img src="/images/chat-icon.png" /></div>
 
                         <div>
                             <h3>Chat with us</h3>
@@ -54,7 +54,7 @@ const handleHelpChange = (e) => {
                         </div>
                     </div>
                     <div className="info-block">
-                        <div className="info-icon"><img src="/icons/contact-call.png" /></div>
+                        <div className="info-icon"><img src="/images/contact-call.png" /></div>
                         <div>
                             <h3>Call us</h3>
                             <p>Mon - Sat from 9AM to 6PM.</p>
@@ -63,7 +63,7 @@ const handleHelpChange = (e) => {
                     </div>
 
                     <div className="info-block">
-                        <div className="info-icon"><img src="/icons/location.png" /></div>
+                        <div className="info-icon"><img src="/images/location.png" /></div>
                         <div>
                             <h3>Visit our office</h3>
                             <p>Come say hello at our office.</p>
@@ -84,11 +84,11 @@ const handleHelpChange = (e) => {
                         <h3>Follow us</h3>
 
                         <div className="social-icons">
-                            <span><img src="/icons/contact-facebook.png" /></span>
-                            <span><img src="/icons/contact-twitter.png" /></span>
-                            <span><img src="/icons/contact-x.png" /></span>
-                            <span><img src="/icons/contact-youtube.png" /></span>
-                            <span><img src="/icons/contact-instagram.png" /></span>
+                            <span><img src="/images/contact-facebook.png" /></span>
+                            <span><img src="/images/contact-twitter.png" /></span>
+                            <span><img src="/images/contact-x.png" /></span>
+                            <span><img src="/images/contact-youtube.png" /></span>
+                            <span><img src="/images/contact-instagram.png" /></span>
                         </div>
                     </div>
                 </div>

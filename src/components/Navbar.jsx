@@ -1,10 +1,10 @@
 import { Link, NavLink, useNavigate } from "react-router-dom";
-import { useState, useContext} from "react";
+import { useState, useContext } from "react";
 import "./Navbar.css";
 import { ShopKartContext } from "../Context/ShopKartContext";
 
-function Navbar({}) {
-    const {userName, cart} = useContext(ShopKartContext);
+function Navbar({ }) {
+    const { userName, cart } = useContext(ShopKartContext);
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     const toggleMenu = () => {
@@ -89,7 +89,7 @@ function Navbar({}) {
                                 <Link to="/cart" className="nav-icon">🛒</Link>
                                 <span className="cart-count">
                                     {cartCount}
-                                    </span>
+                                </span>
                             </div>
                             {/* Account / Greeting */}
                             {userName ? (
@@ -98,29 +98,10 @@ function Navbar({}) {
                                     Hello, {userName}
                                 </span>
                             ) : (
-                                <div className="dropdown account-dropdown">
-                                    <button className="account-btn" type="button" data-bs-toggle="dropdown"
-                                        aria-expanded="false" aria-label="My Account">
-                                        <img src="/icons/profile-icon-2.png" alt="My Account" className="profile-icon" />
-                                    </button>
-
-                                    <ul className="dropdown-menu account-menu">
-                                        <li><a className="dropdown-item" href="/login"> Login </a></li>
-                                        <li><a className="dropdown-item" href="/register"> Register </a></li>
-                                    </ul>
-                                </div>
+                                <Link to="/login" className="nav-icon">
+                                    <img src="/images/profile-icon-2.png" alt="My Account" className="profile-icon" />
+                                </Link>
                             )}
-                            <div className="dropdown account-dropdown">
-
-                                <ul className="dropdown-menu account-menu">
-
-                                    <li> <Link className="dropdown-item" to="/login"> Login </Link> </li>
-
-                                    <li><Link className="dropdown-item" to="/register"> Register </Link> </li>
-
-                                </ul>
-
-                            </div>
                         </div>
                     </div>
                 </div>

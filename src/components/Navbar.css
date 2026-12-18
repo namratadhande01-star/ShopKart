@@ -249,6 +249,12 @@
   text-decoration: none;
 }
 
+.nav-icon img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
 /* =========================
    CART COUNT
    ========================= */

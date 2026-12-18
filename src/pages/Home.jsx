@@ -112,11 +112,11 @@ function Home() {
           {/* Hero Benefits */}
           <div className="hero-benefits">
             <div className="benefit-item">
-              <img src="/icons/secure.png" />  <p>100% Secure Payments</p> </div>
+              <img src="/images/secure.png" />  <p>100% Secure Payments</p> </div>
             <div className="benefit-item">
-              <img src="/icons/clock.png" /> <p>7 Days Easy Returns</p> </div>
+              <img src="/images/clock.png" /> <p>7 Days Easy Returns</p> </div>
             <div className="benefit-item">
-              <img src="/icons/express-delivery.png" /> <p>Fast & Free Delivery</p> </div>
+              <img src="/images/express-delivery.png" /> <p>Fast & Free Delivery</p> </div>
           </div>
         </div>
       </section>
@@ -176,7 +176,7 @@ function Home() {
     <div className="trending-heading">
       <h2 className="trending-title">
         <span className="trending-icon">
-          <img src="/icons/trending.png" alt="Trending" />
+          <img src="/images/trending.png" alt="Trending" />
         </span>
 
         <span> Trending <strong>Now</strong> </span>
@@ -226,7 +226,7 @@ function Home() {
 
  <button className="cart-button">
               <img
-                src="/icons/product-cart.png"
+                src="/images/product-cart.png"
                 alt="Cart"
               />
             </button>

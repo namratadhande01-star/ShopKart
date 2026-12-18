@@ -78,7 +78,7 @@ function Cart() {
                         <div className="empty-cart-icon">
 
                             <img
-                                src="/icons/cart-icon.png"
+                                src="/images/cart-icon.png"
                                 alt="Empty Cart"
                             />
 
@@ -285,7 +285,7 @@ function Cart() {
                                                 >
 
                                                     <img
-                                                        src="/icons/delete-icon.png"
+                                                        src="/images/delete-icon.png"
                                                         alt="Delete"
                                                     />
 
@@ -317,7 +317,7 @@ function Cart() {
                                 >
 
                                     <img
-                                        src="/icons/clear-cart.png"
+                                        src="/images/clear-cart.png"
                                         alt=""
                                     />
 
@@ -437,7 +437,7 @@ function Cart() {
                                 >
 
                                     <img
-                                        src="/icons/coupon.png"
+                                        src="/images/coupon.png"
                                         alt=""
                                     />
 
@@ -453,7 +453,7 @@ function Cart() {
                             <div className="secure-box">
 
                                 <img
-                                    src="/icons/security-icon.png"
+                                    src="/images/security-icon.png"
                                     alt=""
                                     className="secure-icon"
                                 />
